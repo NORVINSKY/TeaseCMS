@@ -22,6 +22,7 @@ define('_SPIN_', 'all-purpose.txt'); //Spintax описания
 define('_CNT_', 0); //Использовать встроенный счетчик [1-ДА, 0-НЕТ]
 define('_RMARK_', 'tracking'); //URI для внутреннего редиректа на клоаку кода [вводить без знака - ?]
 define('_RNREDIR_', 1); //редирект на рандомную страничку при переходе по _RMARK_ [1-ДА, 0-НЕТ]
+define('_CLOAK_', 0); // 0 - клоака выключена, редирект на внутреннюю страничку, 1 - включена, редирект на _R_URL_
 define('_R_URL_', 'https://aff.com/v1/link.php?cat=&idzone=999999&type=8&p=#PAGE#&sub=&block=0&el=&tags=&scr_info=cmVtb3RlfHBvcE1hZ2ljfDIx&gdpr=0&cb=#CB#&cookieconsent=true'); //ссылка попандера
 /*
 В _R_URL_ подставляем ссылку от партнерки, где в idzone должен быть соответсвующий ID,
