@@ -22,7 +22,13 @@ define('_SPIN_', 'all-purpose.txt'); //Spintax описания
 define('_CNT_', 0); //Использовать встроенный счетчик [1-ДА, 0-НЕТ]
 define('_RMARK_', 'tracking'); //URI для внутреннего редиректа на клоаку кода [вводить без знака - ?]
 define('_RNREDIR_', 1); //редирект на рандомную страничку при переходе по _RMARK_ [1-ДА, 0-НЕТ]
-define('_R_URL_', 'https://mail.ru'); //ссылка попандера
+define('_R_URL_', 'https://aff.com/v1/link.php?cat=&idzone=999999&type=8&p=#PAGE#&sub=&block=0&el=&tags=&scr_info=cmVtb3RlfHBvcE1hZ2ljfDIx&gdpr=0&cb=#CB#&cookieconsent=true'); //ссылка попандера
+/*
+В _R_URL_ подставляем ссылку от партнерки, где в idzone должен быть соответсвующий ID,
+#PAGE# - закодированная ссылка адреса странички с которой происходит редирект,
+scr_info - это сервисный хеш, он генерится на фронте, нужно иногда обновлять его,
+#CB# - cache braker, защита от кеша, надо передавать сюда рандомную строку
+*/
 
 
 $DEFCAT_LIST = ['amateur', 'asian', 'babe', 'blonde', 'casting', 'college', 'ebony', 'lesbian', 'parody', 'redhead', 'small tits', 'teen']; //Категории по умолчанию
@@ -42,7 +48,7 @@ $EMB_HOSTS = "'embed.redtube.com', 'www.youporn.com', 'www.pornhub.com'"; //сд
 
 define('_HOST_',  $_SERVER["SERVER_NAME"] ); //прописать домен сайта или вставить $_SERVER["SERVER_NAME"]
 define('_URL_', '//'._HOST_.'/');
-define('_PROTO_', 'http:'); //протокол по умолчанию [https: или http:]
+define('_PROTO_', 'https:'); //протокол по умолчанию [https: или http:]
 
 #Разрешенные символы
 define('_ALLOWED_', "\@'\/\"«»\&#;\.,\s\(\)\*:!\?"); //символы
